@@ -1,0 +1,7 @@
+# Proposition de format v1 : temps_s x y z yaw_deg pitch_deg
+# Repère partagé : Y vers le haut ; angles en degrés.
+# Yaw 0 regarde vers -Z, yaw positif vers +X ; pitch positif vers le haut.
+# Les poses ci-dessous sont des exemples de conception à valider en équipe.
+0.0 0.0 1.6 5.0 0.0 0.0
+5.0 0.0 1.6 0.0 0.0 -10.0
+10.0 2.0 1.6 -4.0 -30.0 -10.0
